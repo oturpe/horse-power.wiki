@@ -29,4 +29,8 @@ Acidity? [Quite reasonable pH sensor][ph-sensor]
 Solution molecular composition?
 
 [ph-sensor]: http://www.atlas-scientific.com/product_pages/circuits/ezo_ph.html
+
 ## Display
+Should display information from the sensors, with the dual idea of allowing monitoring of the process and being informational for the exhibition visitors.
+
+Perhaps dot matrix 32×122 lcd is a good choice?
