@@ -25,7 +25,7 @@ Energy storage and output pulsing might be needed, since the power output of the
 ### Instrumentation
 
 #### Temperature
-Ready made temperature sensor?
+Ready made temperature sensor? Or perhaps a simple ic inserted into a tube?
 
 #### Liquid level
 Perhaps just metallic contacts measuring if level drops too low?
@@ -46,7 +46,9 @@ Solution molecular composition?
 ### Display
 Should display information from the sensors, with the dual idea of allowing monitoring of the process and being informational for the exhibition visitors.
 
-Perhaps dot matrix 32×122 lcd is a good choice?
+Perhaps dot matrix 32×122 lcd is a good choice? A candidate is Newhave Display's [NHD-12232AZ-FL-YBW][nhd-candidate].
+
+[nhd-candidate]: http://eu.mouser.com/search/ProductDetail.aspx?R=0virtualkey0virtualkeyNHD-12232AZ-FL-YBW
 
 ## References
 
