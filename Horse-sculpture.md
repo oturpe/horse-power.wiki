@@ -1,5 +1,8 @@
 Robot like sculpture, the centerpiece and objective of the whole show. The sculpture will not be quite a robot, but will exhibit some robotic characteristics. It will contain the bacteria in the form of fuel cells, some kind of senses and some kind of internal world representing its emotions and thoughts. It will also need a external power supply, since the bacteria will not be able to power it.
 
+## Fuel cell
+This is the [[Microbial fuel cell]], perhaps with different kind of sensor setup - everything is not necessarily needed for this one that is being used rather than just displayed.
+
 ## Senses
 
 ### Vision
