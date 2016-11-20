@@ -3,7 +3,7 @@ Robot like sculpture, the centerpiece and objective of the whole show. The sculp
 ## Senses
 
 ### Vision
-Could IR distance sensor: Sharp's  [GP2Y0A710K0F][hsarp] appears to be ok. Or Ultrasonic Module like [SR04][ultrasonic].
+Could IR distance sensor: Sharp's  [GP2Y0A710K0F][sharp] appears to be ok. Or Ultrasonic Module like [SR04][ultrasonic].
 
 [sharp]: http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y0a710k_e.pdf
 [ultrasonic]: http://www.micropik.com/PDF/HCSR04.pdf
