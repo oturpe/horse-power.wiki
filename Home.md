@@ -3,5 +3,6 @@ Welcome to the Horse Power wiki. This page complements the documentation in [Hor
 Index of pages:
 
 * [[Microbial fuel cell]]
+* [[Horse sculpture]]
 
 [blog]: http://art-horse-power.blogspot.si/
