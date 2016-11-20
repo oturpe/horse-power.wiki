@@ -25,10 +25,17 @@ Energy storage and output pulsing might be needed, since the power output of the
 ### Instrumentation
 
 #### Temperature
-Ready made temperature sensor? Or perhaps a simple ic inserted into a tube?
+Simple and reasonably priced solution would be [LM35DZ-LFT1][lm35] sensor inserted into a sealed tube.
 
-#### Liquid level
-Perhaps just metallic contacts measuring if level drops too low?
+Another option could be [DS18B20][ds18b20] with waterproof cable. However it is more expensive and the 1-wire interface is 
+
+[lm35]: http://eu.mouser.com/ProductDetail/Texas-Instruments/LM35DZ-LFT1/?qs=sGAEpiMZZMusbZ2pNxAMx0XCl46j%252b6Kz0KuNA3uT8fc%3d
+[ds18b20]: http://www.smakshop.si/input-output/smakrobot-elektronika-vhodna-tipala/mikrokrmilnik-vhodno-tipalo-temperaturni-senzor-1820-waterproof.html
+
+#### Light level
+Perhaps with [tept5700][TEPT5700] phototransistor?
+
+[tept5700]: http://eu.mouser.com/ProductDetail/Vishay-Semiconductors/TEPT5700/?qs=sGAEpiMZZMsMHNolIrhXrDRp9xGJKeHrUhVskgzVwbQ%3d
 
 #### Electrical characteristics
 Electrical characteristics of power production and usage are measured using analog-to-digital converters on a microcontroller.
@@ -38,10 +45,17 @@ For voltage the converter works without any external components. The measurement
 For current, a sense resistor is added between load and ground and voltage over it is measured. Using Ohm's law, current can be deduced. The value of sense resistor has to be adjusted to the load. For tests, initial value of 470 Ω is used based on earlier measurements.
 
 #### Chemical analysis
-Acidity? [Quite reasonable pH sensor][ph-sensor]
+Acidity? [Quite reasonably priced pH sensor][ph-sensor]. However, a probe is still needed, they are not cheap either.
 Solution molecular composition?
 
 [ph-sensor]: http://www.atlas-scientific.com/product_pages/circuits/ezo_ph.html
+
+#### Liquid level
+Should not be metallic contacts or other system that is based on conductivity of water. This kind of setup would interface with electron production in the fluid.
+
+Perhaps a permanent magnet on a floater and hall effect switches along its movement path?
+
+On the other hand, it does not seem like we need such measurement. The cells in Parmova survived for weeks without emptying.
 
 ### Display
 Should display information from the sensors, with the dual idea of allowing monitoring of the process and being informational for the exhibition visitors.
