@@ -12,8 +12,12 @@ Could IR distance sensor: Sharp's  [GP2Y0A710K0F][sharp] appears to be ok. Or Ul
 [ultrasonic]: http://www.micropik.com/PDF/HCSR04.pdf
 
 ### Touch
-Theremin-like behavior of carbon fibre skin? Or just making the connection with touch?
+The sense of touch could work by using horse's carbon fibre skin as an antenna for capacitive proximity sensor. One diy idea is to couple the mains frequency to field effect transistor's gate as is done [here][mains]. Otherwise, body and the contact can form a capacitor of some oscillating circuit. Here is an [example of such circuit][tone-detector] using a ne567 tone detector chip.
 
+Or just closing the circuit with a hand? Then it is not proximity related, but a sense of touch really.
+
+[mains]: http://www.thereminworld.com/Forums/T/31360/strange-proximity-sensing-circuit
+[tone-detector]: http://www.circuitstoday.com/proximity-detector-circuit
 ## Emotions
 The [rat brain chip][rat-brain]? Readings from the fuel cell? Measurement of single power pulse from the fuel cells?
 
