@@ -29,9 +29,10 @@ From a washing machine? Perhaps also gearbox components can be acquired from a r
 It is really going to be robotic, perhaps a dc motor (with a [worm drive][worm-drive]?) would work better. Then there could be a proper servo control or movements.
 
 In case a servo system is pursued, the speed control could be one of the following:
-# Armature emf control (see the earlier project [armature-emf-control][armature] for an existing implementation).
-# Tachometer, probably not too difficult construct.
-# Some kind of measurement of steps taken.
+
+1. Armature back-emf based control (see the earlier project [armature-emf-control][armature] for an existing implementation).
+2. Tachometer, probably not too difficult construct.
+3. Some kind of measurement of steps taken.
 
 [worm-drive]: https://en.wikipedia.org/wiki/Worm_drive
 [armature]: https://github.com/oturpe/armature-emf-control
