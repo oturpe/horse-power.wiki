@@ -23,13 +23,9 @@ However, it is not clear if boosting the voltage is a good idea. It causes some 
 Energy storage and output pulsing might be needed, since the power output of the fuel cell stack it expected to be very low, meaning only about 80 μW per cell. Many loads require larger amounts. Energy is probably best stored in in a capacitor or a capacitor bank. For pulsing, the voltage over the capacitor should be measured. The output should open at some predefined value. For instance, pulse could start when capacitor voltage exceeds 3.0 V and end when it goes below 2.0 V.
 
 ### Pump system
-The pumps are used to move the liquid around for some reason.
+Pumps are needed to oxidize water in anode and to mix the solution in cathode.
 
-(TODO: What is this reason? Zoran maybe knows.)
-
-[Peristaltic pump][peristaltic] is used for pumping the meat solution. Use of other kind of pump might cause problems when meat particles in the liquid clog the pump mechanism.
-
-Another kind of pump for water circulation? This was perhaps for oxidizing the water?
+[Peristaltic pump][peristaltic] is used for pumping the meat solution. Use of other kind of pump might cause problems when meat particles in the liquid clog the pump mechanism. Oxidization is done with a simple air pump.
 
 [peristaltic]: http://www.verderflex.com/en/how-do-peristaltic-pumps-work/
 
@@ -54,6 +50,11 @@ Electrical characteristics of power production and usage are measured using anal
 For voltage the converter works without any external components. The measurement is taken between fuel cell stack anode (connected to ground plane) and cathode.
 
 For current, a sense resistor is added between load and ground and voltage over it is measured. Using Ohm's law, current can be deduced. The value of sense resistor has to be adjusted to the load. For tests, initial value of 470 Ω is used based on earlier measurements.
+
+#### Solution opaqueness
+Emitter and sensor, e.g. led and phototransistor.
+
+TODO: Details?
 
 #### Chemical analysis
 Acidity? [Quite reasonably priced pH sensor][ph-sensor]. However, a probe is still needed, they are not cheap either.
