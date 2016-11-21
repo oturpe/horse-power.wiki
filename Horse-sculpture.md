@@ -6,10 +6,11 @@ This is the [[Microbial fuel cell]], perhaps with different kind of sensor setup
 ## Senses
 
 ### Vision
-Could IR distance sensor: Sharp's  [GP2Y0A710K0F][sharp] appears to be ok. Or Ultrasonic Module like [SR04][ultrasonic].
+Could IR distance sensor: Sharp's  [GP2Y0A710K0F][sharp] appears to be ok. Or Ultrasonic Module like [SR04][ultrasonic]. Or then [HC-SR501][sr501] infra red sensor?
 
 [sharp]: http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y0a710k_e.pdf
 [ultrasonic]: http://www.micropik.com/PDF/HCSR04.pdf
+[sr501]: https://www.mpja.com/download/31227sc.pdf
 
 ### Touch
 The sense of touch could work by using horse's carbon fibre skin as an antenna for capacitive proximity sensor. One diy idea is to couple the mains frequency to field effect transistor's gate as is done [here][mains]. Otherwise, body and the contact can form a capacitor of some oscillating circuit. Here is an [example of such circuit][tone-detector] using a ne567 tone detector chip.
