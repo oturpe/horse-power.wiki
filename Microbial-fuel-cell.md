@@ -22,6 +22,17 @@ However, it is not clear if boosting the voltage is a good idea. It causes some 
 
 Energy storage and output pulsing might be needed, since the power output of the fuel cell stack it expected to be very low, meaning only about 80 μW per cell. Many loads require larger amounts. Energy is probably best stored in in a capacitor or a capacitor bank. For pulsing, the voltage over the capacitor should be measured. The output should open at some predefined value. For instance, pulse could start when capacitor voltage exceeds 3.0 V and end when it goes below 2.0 V.
 
+### Pump system
+The pumps are used to move the liquid around for some reason.
+
+(TODO: What is this reason? Zoran maybe knows.)
+
+[Peristaltic pump][peristaltic] is used for pumping the meat solution. Use of other kind of pump might cause problems when meat particles in the liquid clog the pump mechanism.
+
+Another kind of pump for water circulation? This was perhaps for oxidizing the water?
+
+[peristaltic]: http://www.verderflex.com/en/how-do-peristaltic-pumps-work/
+
 ### Instrumentation
 
 #### Temperature
