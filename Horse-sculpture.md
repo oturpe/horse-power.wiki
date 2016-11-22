@@ -13,12 +13,16 @@ Could IR distance sensor: Sharp's  [GP2Y0A710K0F][sharp] appears to be ok. Or Ul
 [sr501]: https://www.mpja.com/download/31227sc.pdf
 
 ### Touch
-The sense of touch could work by using horse's carbon fibre skin as an antenna for capacitive proximity sensor. One diy idea is to couple the mains frequency to field effect transistor's gate as is done [here][mains]. Otherwise, body and the contact can form a capacitor of some oscillating circuit. Here is an [example of such circuit][tone-detector] using a ne567 tone detector chip.
+The sense of touch could work by using horse's carbon fibre skin as an antenna for capacitive proximity sensor. This is done by coupling field effect transistor's gate to electric field of nearby objects (such as human body). This effect was found in [Theremin World forums][theremin-world], originally presented by [SimpleTronic][simpletronic] Youtube video.
+
+Otherwise, body and the contact can form a capacitor of some oscillating circuit. Here is an [example of such circuit][tone-detector] using a ne567 tone detector chip. However, that chip seems to be a bit difficult to find.
 
 Or just closing the circuit with a hand? Then it is not proximity related, but a sense of touch really.
 
-[mains]: http://www.thereminworld.com/Forums/T/31360/strange-proximity-sensing-circuit
+[theremin-world]: http://www.thereminworld.com/Forums/T/31360/strange-proximity-sensing-circuit
+[simpletronic]: https://www.youtube.com/watch?v=HwC6EHah9xI
 [tone-detector]: http://www.circuitstoday.com/proximity-detector-circuit
+
 ## Emotions
 The [rat brain chip][rat-brain]? Readings from the fuel cell? Measurement of single power pulse from the fuel cells?
 
