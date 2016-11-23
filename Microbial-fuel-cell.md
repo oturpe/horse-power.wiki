@@ -72,7 +72,7 @@ On the other hand, it does not seem like we need such measurement. The cells in 
 ### Display
 Should display information from the sensors, with the dual idea of allowing monitoring of the process and being informational for the exhibition visitors.
 
-Perhaps dot matrix 32×122 lcd is a good choice? A candidate is Newhave Display's [NHD-12232AZ-FL-YBW][nhd-candidate].
+Perhaps dot matrix 32×122 lcd is a good choice? A candidate is Newhaven Display's [NHD-12232AZ-FL-YBW][nhd-candidate].
 
 [nhd-candidate]: http://eu.mouser.com/search/ProductDetail.aspx?R=0virtualkey0virtualkeyNHD-12232AZ-FL-YBW
 
