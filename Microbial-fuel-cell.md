@@ -43,12 +43,14 @@ Another option could be [DS18B20][ds18b20] with waterproof cable. However it is 
 [ds18b20]: http://www.smakshop.si/input-output/smakrobot-elektronika-vhodna-tipala/mikrokrmilnik-vhodno-tipalo-temperaturni-senzor-1820-waterproof.html
 
 #### Light level
-Ambient light amounts can be measured using [tept5700][TEPT5700] linear phototransistor. The values are read by means of analog-to-digital conversion in the microcontroller. The sensor should be positioned close to the liquid, but outside it to avoid issues with opacity.
+Ambient light amounts can be measured using [tept5700][tept5700] linear phototransistor. The values are read by means of analog-to-digital conversion in the microcontroller. The sensor should be positioned close to the liquid, but outside it to avoid issues with opacity.
 
-[tept5700]: http://eu.mouser.com/ProductDetail/Vishay-Semiconductors/TEPT5700/?qs=sGAEpiMZZMsMHNolIrhXrDRp9xGJKeHrUhVskgzVwbQ%3d
+[tept5700]: http://eu.mouser.com/ProductDetail/Vishay-Semiconductors/TEPT5700
 
 #### Solution opacity
-Solution opacity is measured using [tept5600][TEPT5600] narrow beam phototransistor measuring amount of light that passes through the liquid. The light source is an ordinary white led.
+Solution opacity is measured using [tept5600][tept5600] narrow beam phototransistor measuring amount of light that passes through the liquid. The light source is an ordinary white led.
+
+[tept5600]: http://eu.mouser.com/ProductDetail/Vishay-Semiconductors/TEPT5600
 
 #### Electrical characteristics
 Electrical characteristics of power production and usage are measured using analog-to-digital converters on a microcontroller.
