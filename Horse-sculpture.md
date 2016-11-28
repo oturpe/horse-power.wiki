@@ -29,9 +29,13 @@ The [rat brain chip][rat-brain]? Readings from the fuel cell? Measurement of sin
 [rat-brain]: http://singularityhub.com/2010/10/06/videos-of-robot-controlled-by-rat-brain-amazing-technology-still-moving-forward/
 
 ## Actuators
-From a washing machine? Perhaps also gearbox components can be acquired from a repair service?
+All four legs of the horse will be run with only a single motor. The motor is an asynchronous ac motor. The speed is controlled with [M200-012-00042][m200] inverter.
 
-It is really going to be robotic, perhaps a dc motor (with a [worm drive][worm-drive]?) would work better. Then there could be a proper servo control or movements.
+[m200]: http://www.emersonindustrial.com/en-EN/documentcenter/ControlTechniques/Brochures/M200-Brochure-en.pdf
+
+Another idea: Scrap a washing machine and use its parts?? Perhaps also gearbox components can be acquired from a repair service?
+
+If it would really have robotic qualities, perhaps a dc motor (with a [worm drive][worm-drive]?) would work better. Then there could be a proper servo control or movements.
 
 [worm-drive]: https://en.wikipedia.org/wiki/Worm_drive
 
