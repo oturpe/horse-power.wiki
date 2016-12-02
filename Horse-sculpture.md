@@ -29,24 +29,10 @@ The [rat brain chip][rat-brain]? Readings from the fuel cell? Measurement of sin
 [rat-brain]: http://singularityhub.com/2010/10/06/videos-of-robot-controlled-by-rat-brain-amazing-technology-still-moving-forward/
 
 ## Actuators
-All four legs of the horse will be run with only a single motor. The motor is an asynchronous ac motor. The speed is controlled with [M200-012-00042][m200] inverter.
+All four legs of the horse will be run with only a single motor. The motor is asynchronous ac motor [BN71A4B14][motor] with [VF49 P60/1][vf49] worm drive gearbox, both from Bonfiglioli. This arrangement gives 0.25 kW of power and torque of 55 Nm with speed of rotation being about 20 rounds per minute. Additionally there will be a belt drive that provides additional 1:3 reduction, giving final speed of 6.7 rounds per minute.
 
+The motor is controlled by [M200-012-00042][m200] inverter. This will allow fine tuning the speed of rotation, as well as changing the direction and allowing running the three phase motor from single phase supply. The inverter is connected to a microcontroller through its analog and digital i/o terminals, allowing control of actuators based on senses and emotions.
+
+[motor]: http://www.bonfiglioli.com/en/industrial/products/electric-motors/synchronous-and-asynchronousac-ac-motors/product/bn-ac-motors/
+[vf49]: http://www.bonfiglioli.com/en/industrial/products/gearmotors-gearboxes/worm-gear-motors/product/vfw-universal-worm-gear-motor/
 [m200]: http://www.emersonindustrial.com/en-EN/documentcenter/ControlTechniques/Brochures/M200-Brochure-en.pdf
-
-Another idea: Scrap a washing machine and use its parts?? Perhaps also gearbox components can be acquired from a repair service?
-
-If it would really have robotic qualities, perhaps a dc motor (with a [worm drive][worm-drive]?) would work better. Then there could be a proper servo control or movements.
-
-[worm-drive]: https://en.wikipedia.org/wiki/Worm_drive
-
-In case a servo system is pursued, the speed control could be one of the following:
-
-1. Armature back-emf based control (see the earlier project [armature-emf-control][armature] for an existing implementation).
-2. Tachometer, probably not too difficult construct.
-3. Some kind of measurement of steps taken.
-
-[armature]: https://github.com/oturpe/armature-emf-control
-
-Another idea: use pneumatic artificial muscles. They might be lighter.
-
-The best amount of actuators would be four, one of each leg. But it should be first checked what the horse's frame can support.
