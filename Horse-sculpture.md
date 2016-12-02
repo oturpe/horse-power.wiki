@@ -6,24 +6,20 @@ This is the [[Microbial fuel cell]], perhaps with different kind of sensor setup
 ## Senses
 
 ### Vision
-Could IR distance sensor: Sharp's  [GP2Y0A710K0F][sharp] appears to be ok. Or Ultrasonic Module like [SR04][ultrasonic]. Or then [HC-SR501][sr501] infra red sensor?
+Horse has two kinds of vision, ultrasound and infrared motion sensor. For these sensor modules [SR04][ultrasonic] and [HC-SR501][sr501] are used. As the horse has symmetrical forward and backward movement, identical sensors are set up for both directions. A single infrared sensor has a very wide angle and range, only one sensor is needed for a direction. Motion sensors have a narrow angle, so three are used for a direction: one on each leg to spot obstacles on floor level, and one higher up to stop people and possible obstacles that do not extend to floor.
 
-[sharp]: http://www.sharp-world.com/products/device/lineup/data/pdf/datasheet/gp2y0a710k_e.pdf
 [ultrasonic]: http://www.micropik.com/PDF/HCSR04.pdf
 [sr501]: https://www.mpja.com/download/31227sc.pdf
 
 ### Touch
-The sense of touch could work by using horse's carbon fibre skin as an antenna for capacitive proximity sensor. This is done by coupling field effect transistor's gate to electric field of nearby objects (such as human body). This effect was found in [Theremin World forums][theremin-world], originally presented by [SimpleTronic][simpletronic] Youtube video.
-
-Otherwise, body and the contact can form a capacitor of some oscillating circuit. Here is an [example of such circuit][tone-detector] using a ne567 tone detector chip. However, that chip seems to be a bit difficult to find.
-
-Or just closing the circuit with a hand? Then it is not proximity related, but a sense of touch really.
+The sense of touch could work by using horse's carbon fibre skin as an antenna for capacitive proximity sensor. This is done by coupling field effect transistor's gate to electric field of nearby objects (such as human body). The effect was found in [Theremin World forums][theremin-world], originally presented by [SimpleTronic][simpletronic] Youtube video.
 
 [theremin-world]: http://www.thereminworld.com/Forums/T/31360/strange-proximity-sensing-circuit
 [simpletronic]: https://www.youtube.com/watch?v=HwC6EHah9xI
-[tone-detector]: http://www.circuitstoday.com/proximity-detector-circuit
 
 ## Emotions
+It seems that the condition of bacteria will be the horse's emotions. How exactly?
+
 The [rat brain chip][rat-brain]? Readings from the fuel cell? Measurement of single power pulse from the fuel cells?
 
 [rat-brain]: http://singularityhub.com/2010/10/06/videos-of-robot-controlled-by-rat-brain-amazing-technology-still-moving-forward/
