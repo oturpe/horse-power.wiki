@@ -47,4 +47,4 @@ Parameter | Value  | Description
 00.008    | 230    | Motor rated voltage (V) _Is this value set correctly?_
 00.009    | 0.73   | Motor rated cos φ
 00.010    | ALL    | Parameter access 
-07.008    | 2.050  | Analog input scaling to go from Arduino's 0 ... 5 V signal to inverter's 0 ... 10 V, with a little extra to take into account the possibility of some losses in the path
+07.008    | 2.20  | Analog input scaling to go from Arduino's 0 ... 5 V signal to inverter's 0 ... 10 V, with a little extra to take into account the possibility of some losses in the path
