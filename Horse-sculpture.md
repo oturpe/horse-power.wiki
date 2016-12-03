@@ -32,3 +32,19 @@ The motor is controlled by [M200-012-00042][m200] inverter. This will allow fine
 [motor]: http://www.bonfiglioli.com/en/industrial/products/electric-motors/synchronous-and-asynchronousac-ac-motors/product/bn-ac-motors/
 [vf49]: http://www.bonfiglioli.com/en/industrial/products/gearmotors-gearboxes/worm-gear-motors/product/vfw-universal-worm-gear-motor/
 [m200]: http://www.emersonindustrial.com/en-EN/documentcenter/ControlTechniques/Brochures/M200-Brochure-en.pdf
+
+The inverter's parameters are set as follows:
+
+Parameter | Value  | Description
+----------| -------| -----------------------
+00.001    | 0      | Minimum speed (Hz)
+00.002    | 50     | Maximum speed (Hz)
+00.003    | 5.0    | Acceleration speed (s)
+00.004    | 10.0   | Decelaration speed (s)
+00.005    | AV     | Drive configuration
+00.006    | 0.78   | Motor rated current (A)
+00.007    | 1380.0 | Motor rated speed (rpm)
+00.008    | 230    | Motor rated voltage (V) _Is this value set correctly?_
+00.009    | 0.73   | Motor rated cos φ
+00.010    | ALL    | Parameter access 
+07.008    | 2.050  | Analog input scaling to go from Arduino's 0 ... 5 V signal to inverter's 0 ... 10 V, with a little extra to take into account the possibility of some losses in the path
