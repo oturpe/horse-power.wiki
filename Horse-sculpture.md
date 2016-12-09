@@ -24,7 +24,7 @@ The [rat brain chip][rat-brain]? Readings from the fuel cell? Measurement of sin
 [rat-brain]: http://singularityhub.com/2010/10/06/videos-of-robot-controlled-by-rat-brain-amazing-technology-still-moving-forward/
 
 ## Actuators
-All four legs of the horse will be run with only a single motor. The motor is asynchronous ac motor [BN71A4B14][motor] with [VF49 P60/1][vf49] worm drive gearbox, both from Bonfiglioli. This arrangement gives 0.25 kW of power and torque of 55 Nm with speed of rotation being about 20 rounds per minute. Additionally there will be a belt drive that provides additional 1:3 reduction, giving final speed of 6.7 rounds per minute.
+All four legs of the horse will be run with only a single motor. The motor is asynchronous ac motor [BN71A4B14][motor] with [VF49 P60/1][vf49] worm drive gearbox, both from Bonfiglioli. According to catalogue, this arrangement gives 0.25 kW of power and torque of 55 Nm with speed of rotation being about 20 rounds per minute. Additionally there will be a belt drive that provides additional 1:3 reduction, giving final speed of 6.7 rounds per minute. The motor is wired in delta configuration as it will be ran from 230 V supply.
 
 The motor is controlled by [M200-012-00042][m200] inverter. This will allow fine tuning the speed of rotation, as well as changing the direction and allowing running the three phase motor from single phase supply. The inverter is connected to a microcontroller through its analog and digital i/o terminals, allowing control of actuators based on senses and emotions.
 
@@ -41,9 +41,9 @@ Parameter | Value  | Description
 00.003    | 5.0    | Acceleration speed (s)
 00.004    | 10.0   | Decelaration speed (s)
 00.005    | AV     | Drive configuration
-00.006    | 0.78   | Motor rated current (A)
+00.006    | 1.35   | Motor rated current (A)
 00.007    | 1380.0 | Motor rated speed (rpm)
-00.008    | 230    | Motor rated voltage (V) _Is this value set correctly?_
+00.008    | 230    | Motor rated voltage (V)
 00.009    | 0.73   | Motor rated cos φ
 00.010    | ALL    | Parameter access 
 07.008    | 2.20  | Analog input scaling to go from Arduino's 0 ... 5 V signal to inverter's 0 ... 10 V, with a little extra to take into account the possibility of some losses in the path
