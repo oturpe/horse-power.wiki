@@ -6,16 +6,15 @@ This is the [[Microbial fuel cell]], perhaps with different kind of sensor setup
 ## Senses
 
 ### Vision
-Horse has two kinds of vision, ultrasound and infrared motion sensor. For these sensor modules [SR04][ultrasonic] and [HC-SR501][sr501] are used. As the horse has symmetrical forward and backward movement, identical sensors are set up for both directions. A single infrared sensor has a very wide angle and range, only one sensor is needed for a direction. Motion sensors have a narrow angle, so three are used for a direction: one on each leg to spot obstacles on floor level, and one higher up to stop people and possible obstacles that do not extend to floor.
+Horse has two kinds of vision, ultrasound and infrared motion sensor. For these sensor modules [SR04][ultrasonic] and [HC-SR501][sr501] are used. As the horse has symmetrical forward and backward movement, identical sensors are set up for both directions. A single infrared sensor has a very wide angle and range, only one sensor is needed for a direction. Motion sensors have a narrow angle, so three are used for a direction: one on each leg to spot obstacles on floor level, and one higher up to stop people and possible obstacles that do not extend to floor. The triggers of all three sensors are hooked together, so that all fire on the same instant. The same goes for echo pins. Here diodes are used to perform logical OR, so that the first sensor to respond determines the distance as reported to control program.
 
 [ultrasonic]: http://www.micropik.com/PDF/HCSR04.pdf
 [sr501]: https://www.mpja.com/download/31227sc.pdf
 
 ### Touch
-The sense of touch could work by using horse's carbon fibre skin as an antenna for capacitive proximity sensor. This is done by coupling field effect transistor's gate to electric field of nearby objects (such as human body). The effect was found in [Theremin World forums][theremin-world], originally presented by [SimpleTronic][simpletronic] Youtube video.
+The sense of touch could work by using horse's carbon fibre skin as an antenna for capacitive proximity sensor. This is done by pulling an output in in the microcontroller high and reading the value through resistor-capacitor network. Skin is added in parallel with the capacitor, coupling capacitively with nearby human body. The time needed for propagation is measured, allowing touch detection. Signal from a single output is sent to four separate inputs, allowing the horse to sense four different parts of its body. This system was inspired by Arduino [Capacitive sensing library][cap-sense].
 
-[theremin-world]: http://www.thereminworld.com/Forums/T/31360/strange-proximity-sensing-circuit
-[simpletronic]: https://www.youtube.com/watch?v=HwC6EHah9xI
+[cap-sense]: http://playground.arduino.cc/Main/CapacitiveSensor?from=Main.CapSense
 
 ## Emotions
 It seems that the condition of bacteria will be the horse's emotions. How exactly?
